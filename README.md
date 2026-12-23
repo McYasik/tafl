@@ -40,3 +40,7 @@ l'API utilisée n'a pas changé : `initialState`, `getPossibleActions`, `getPoss
 
 En Brandubh, chaque niveau bat le précédent dans les deux camps. En Copenhague, la difficile reste
 faible avec les attaquants : la page se fige pendant sa réflexion, jusqu'à 1,5 s.
+
+## Licence
+
+[MIT](LICENSE). La bibliothèque tafl embarquée garde la sienne (`vendor/tafl/LICENSE`).
